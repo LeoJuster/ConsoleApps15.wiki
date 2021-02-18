@@ -43,28 +43,28 @@ The Application should:
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0 | |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | |
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 | 1609.34 | |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69 | |
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 | 1.0 | |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0 | |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | |
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 | |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | |
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Error Message | |
+| 02 | Invalid unit | choice = 55 | Error Message | Error Message | |
+| 03 | Invalid number | choice = "miles" | Error Message | Error Message | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. My Application is limited to only Miles, Metres and Feet when there are many other metrics.
+2. The addition of other measurements could be a good improvement.
+3. Another improvement could be making the application more interactive for instance, instead of entering numbers to select measurements, you could simply click.
+4. Also, for some number you have to enter to convert, I noticed it needed a decimal place and sometimes the user may not remember to add one. So, making it so that a single number can stand-alone may be more efficient.
+5. One more limitation could be that the programme itself is not engaging enough and may not attract people users, due to its lack of design and aesthetics.
