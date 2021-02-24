@@ -33,7 +33,7 @@ The Application should:
 
 *This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
+![Screen Shot](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App01/images/Testing%20screenshot.png)
 ## Unit Testing (24 Marks)
 ![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
 
@@ -58,9 +58,9 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | Error Message | |
-| 02 | Invalid unit | choice = 55 | Error Message | Error Message | |
-| 03 | Invalid number | choice = "miles" | Error Message | Error Message | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | No Error Message | Sends me stright back into code |
+| 02 | Invalid unit | choice = 55 | Error Message | No Error Message | Sends me stright back into code |
+| 03 | Invalid number | choice = "miles" | Error Message | No Error Message | Sends me stright back into code |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. My Application is limited to only Miles, Metres and Feet when there are many other metrics.
