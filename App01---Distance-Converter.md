@@ -30,8 +30,8 @@ The Application should:
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
 ![App01 Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App01/images/Screenshot%202021-03-01%20at%2019.34.13.png)
+![App01 Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App01/images/Screenshot%202021-03-01%20at%2019.34.20.png)
 
-*This was completed in Visual Studio which cannot display the relationships and therefore gets less marks (2) than the same diagram completed in Visual Paradigm.*
 ## Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App01/images/Testing%20screenshot.png)
 ## Unit Testing (24 Marks)
