@@ -58,9 +58,9 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | No Error Message | Sends me stright back into code |
-| 02 | Invalid unit | choice = 55 | Error Message | No Error Message | Sends me stright back into code |
-| 03 | Invalid number | choice = "miles" | Error Message | No Error Message | Sends me stright back into code |
+| 01 | Invalid distance | miles = 1.0m | Error Message | No Error Message | Sends me straight back into code |
+| 02 | Invalid unit | choice = 55 | Error Message | No Error Message | Sends me straight back into code |
+| 03 | Invalid number | choice = "miles" | Error Message | No Error Message | Sends me straight back into code |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. My Application is limited to only Miles, Metres and Feet when there are many other metrics.
