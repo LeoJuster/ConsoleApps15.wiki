@@ -30,8 +30,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Limitation you are unable to go back and edit the grade if entered incorrectly.
+2. Improvemnt could be that it sections who has passed from who have failed.
+3. Improvement could be students can be categorised into different groups, For example 1st class, 2nd class upper etc.
+4. Limitation if a mistake is made anywhere you will need to start the programme again.
+5. Extension could be the ability to add and remove students from the list.
