@@ -28,7 +28,7 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-1 - Message Post
+1 - Post Message
 ![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/1-Message%20post.png)
 2 - Add Photo
 ![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/2-Add%20Photo.png)
