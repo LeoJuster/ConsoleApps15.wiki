@@ -28,7 +28,10 @@ The user can:-
 *to be replaced by the student*
 ![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/1-Message%20post.png)
+![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/2-Add%20Photo.png)
+![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/3-Display%20all%20post%20by%20a%20user.png)
+![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/4-Display%20all%20posts.png)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
