@@ -32,7 +32,7 @@ The user can:-
 ![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/1-Message%20post.png)
 2 - Add Photo
 ![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/2-Add%20Photo.png)
-3 - Display all posy by user
+3 - Display all posts by user
 ![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/3-Display%20all%20post%20by%20a%20user.png)
 4 - Display all posts
 ![Class Diagram](https://github.com/LeoJuster/ConsoleApps15/blob/master/ConsoleAppProject/App04/4-Display%20all%20posts.png)
